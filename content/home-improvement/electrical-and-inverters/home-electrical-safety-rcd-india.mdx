@@ -1,0 +1,183 @@
+---
+title: "Home electrical safety in India: RCDs, earthing, MCBs, wire sizes and inverter wiring"
+description: "How to make an Indian home's wiring safe: why a 30 mA RCD is required for domestic installations under the CEA 2023 regulations, how MCBs, RCCBs and RCBOs differ, earthing and how to test it, common wire sizes, safe inverter and solar connections, monsoon risks and a checklist for older flats."
+slug: home-electrical-safety-rcd-india
+hub: home
+category: home-improvement
+subcategory: electrical-and-inverters
+tags:
+  - electrical-safety
+  - rcd
+  - rccb
+  - mcb
+  - earthing
+  - inverter
+  - wiring
+type: supporting
+tldr: "Regulation 44 of the CEA (Measures relating to Safety and Electric Supply) Regulations 2023 requires electrical installations to be protected by a residual current device, with a tripping current of not more than 30 mA for domestic installations. An MCB protects wires from overload and short circuit; an RCD or RCCB protects people from electric shock and earth leakage; an RCBO does both. Replace old rewireable fuses, check earthing with a tester every year or two, use copper wire sized for each circuit, wire the inverter through a proper changeover, and press the RCD test button every month."
+author: Chirag Singhal
+published: 2026-12-11
+updated: 2026-12-11
+lastChecked: 2026-12-11
+ymyl: true
+sensitive: false
+sources:
+  - https://upload.indiacode.nic.in/showfile?actid=AC_RJ_83_1095_00001_00001_1609928012539&type=regulation&filename=centralelectricity2023.pdf
+  - https://cea.nic.in/
+  - https://www.bis.gov.in/
+  - https://www.ecatn.org/CEA-Regulations-2023.pdf
+---
+
+<Callout type="warning" title="Electrical work needs a licensed electrician">
+This post explains what to ask for and check. It does not replace a licensed electrician. Never open a distribution board or work on live wiring yourself. If you smell burning, see sparks or get a shock, switch off the main supply and call an electrician. Last checked: 11 December 2026.
+</Callout>
+
+This post is part of the [Home renovation in India guide](/blog/home-renovation-india-guide/).
+
+## Why this matters
+
+Electrical faults cause shocks and fires in Indian homes every year, and older buildings are most at risk: rewireable fuses, undersized wires, no earth leakage protection and extra loads such as ACs, geysers and induction cooktops that the wiring was never designed for.
+
+Three devices do most of the protecting:
+
+| Device | Protects against | How it works |
+| --- | --- | --- |
+| MCB (miniature circuit breaker) | Overload and short circuit that can overheat wires and start fires | Trips when current goes above its rating, such as 6, 10, 16, 20 or 32 A |
+| RCD or RCCB (residual current device or circuit breaker) | Electric shock and earth leakage | Trips when the current going out and coming back differ, such as when current leaks through a person |
+| RCBO | Both | An MCB and an RCD in one unit, for a single circuit |
+
+An MCB does **not** protect you from a shock. A shock that can kill is a fraction of an ampere, far below an MCB's rating. That is why an RCD is needed.
+
+## What the law says about RCDs
+
+Regulation 44 of the **CEA (Measures relating to Safety and Electric Supply) Regulations, 2023** requires electrical installations to be controlled by a residual current device. For a **domestic installation**, the RCD's residual operating current must **not exceed 30 mA**. [LIKELY: regulation text published on India Code and by CEA.] The exception in the text concerns certain supply arrangements bonded to the transformer neutral, not ordinary homes.
+
+In plain terms: every home should have at least one **30 mA RCD** protecting its circuits.
+
+<Callout type="tip" title="Test the RCD every month">
+Every RCD has a "T" or test button. Press it once a month. The RCD should trip at once. If it does not, it is faulty and must be replaced.
+</Callout>
+
+## A safe distribution board layout
+
+```mermaid
+flowchart LR
+  M[Meter] --> I[Main isolator or DP MCB]
+  I --> R1[RCD 30 mA: lights and sockets]
+  I --> R2[RCD 30 mA or RCBO: bathrooms and kitchen]
+  I --> R3[RCBO: AC circuits]
+  R1 --> C1[MCB 6 A lights]
+  R1 --> C2[MCB 16 A sockets]
+  R2 --> C3[MCB 16 or 20 A geyser]
+  R2 --> C4[MCB 16 A kitchen]
+  R3 --> C5[MCB 16 to 20 A per AC]
+```
+
+Splitting circuits across two RCDs means one fault does not black out the whole home. [LIKELY: common design practice; your electrician will size it for your load.]
+
+## Wire sizes in common use
+
+| Circuit | Typical copper wire size | Typical MCB |
+| --- | --- | --- |
+| Lights and fans | 1.5 sq mm | 6 A or 10 A |
+| 6 A sockets | 2.5 sq mm | 10 A or 16 A |
+| 16 A power sockets (fridge, washing machine) | 2.5 sq mm | 16 A |
+| Geyser (2 to 3 kW) | 2.5 to 4 sq mm | 16 A or 20 A |
+| 1.5 ton split AC | 4 sq mm | 16 A or 20 A |
+| Induction cooktop or oven | 4 sq mm | 20 A |
+
+[LIKELY: typical values used by electricians under IS 732 practice. Length of run, grouping and the actual load change the right size.]
+
+Ask for copper wires from a known brand with the BIS ISI mark, and flame retardant (FR) or FR-LSH insulation. Check the size printed on the wire.
+
+## Earthing
+
+Earthing gives fault current a safe path to the ground, so the RCD or MCB can trip.
+
+- Every socket and metal appliance body should connect to the earth wire.
+- Apartment buildings usually have common earth pits; independent houses need their own.
+- The earth pit (pipe or plate, often with a chemical compound) needs maintenance, especially in dry soil.
+
+### How to check earthing
+
+- An electrician measures **earth resistance** with an earth tester. Lower is better; many electricians aim for a few ohms. [LIKELY]
+- A simple check is the voltage between neutral and earth at a socket, which should be very low (often under about 2 volts). A high reading suggests poor earthing. [LIKELY]
+
+Do not rely on a "tester screwdriver" alone. It does not test earthing.
+
+## Inverters and home backup
+
+Power cuts mean many Indian homes have an inverter with batteries. Safe wiring matters:
+
+- The inverter should feed only selected circuits (lights, fans, router) through a proper **changeover switch** or the inverter's built-in transfer, never by back-feeding the mains.
+- Keep batteries in a ventilated place away from bedrooms and the gas cylinder. Tubular lead-acid batteries release hydrogen while charging; sealed and lithium batteries less so. [LIKELY]
+- Size the inverter for the load: add the watts of what you will run and choose a VA rating above that.
+
+### Sizing example
+
+| Load | Watts |
+| --- | --- |
+| 4 LED lights at 10 W | 40 |
+| 3 ceiling fans at 75 W (or 30 W BLDC) | 225 |
+| Router and phone charging | 30 |
+| TV | 80 |
+| Total | 375 |
+
+A 700 to 900 VA inverter covers this load. A 150 Ah battery at 12 V stores about 1,800 Wh; at 375 W, with losses, that is roughly 3.5 to 4 hours. [LIKELY: rough calculation assuming 80% usable energy.]
+
+Switching to BLDC fans of about 28 to 35 W can nearly double backup time on the same battery.
+
+## Rooftop solar and the home wiring
+
+If you add rooftop solar, the inverter connects to the home's distribution board and the DISCOM's net meter. It needs DC and AC isolators, surge protection and earthing on the solar side as well. See [PM Surya Ghar rooftop solar guide](/blog/pm-surya-ghar-rooftop-solar-guide/).
+
+## Monsoon and bathroom risks
+
+- Water and electricity meet in bathrooms, balconies and outdoor points. These need RCD protection and splash-proof sockets.
+- Do not use extension boards on wet floors.
+- After flooding, do not switch the supply back on until an electrician has checked the wiring.
+- Use geysers with thermostat and safety valve, and do not leave them on for hours.
+
+## Signs your wiring needs work
+
+| Sign | What it may mean |
+| --- | --- |
+| Rewireable fuses (porcelain carriers) | Old system with no proper protection |
+| MCBs trip often | Overload or fault |
+| Warm or discoloured sockets and switches | Loose connection or overload |
+| Flickering lights when the AC starts | Undersized wiring or a loose neutral |
+| Mild shock from appliances | Poor earthing; get it checked at once |
+| Aluminium wires | Older installation; consider rewiring |
+| Burning smell | Switch off and call an electrician |
+
+## Costs
+
+Replacing an old fuse board with a new MCB and RCD board is one of the cheapest safety upgrades. A 30 mA, 40 A or 63 A double-pole RCCB from a known brand usually costs a few thousand rupees, plus labour. [GUESS: check current prices.] Full rewiring of a 2BHK is covered in the [renovation guide](/blog/home-renovation-india-guide/).
+
+## India and the world
+
+| Country | Shock protection rule for homes |
+| --- | --- |
+| India | 30 mA RCD for domestic installations (CEA Regulations 2023) |
+| United Kingdom | 30 mA RCD protection for most socket circuits and bathroom circuits (BS 7671) |
+| United States | GFCI protection at about 5 mA for bathrooms, kitchens, outdoors and other wet areas (NEC) |
+| Australia | 30 mA RCDs on all final sub-circuits for new work |
+
+[LIKELY: summary of each country's wiring rules.] India's rule is similar to the UK and Australia. The gap in India is enforcement in older homes, so the owner has to ask for it.
+
+## A short checklist
+
+- [ ] At least one 30 mA RCD protecting home circuits
+- [ ] MCBs, not rewireable fuses
+- [ ] Earthing tested in the last one to two years
+- [ ] Copper wire sizes suited to each circuit, ISI-marked, FR insulation
+- [ ] Separate circuits for ACs, geyser and kitchen
+- [ ] Inverter connected through a proper changeover
+- [ ] RCD test button pressed every month
+
+## Related reading
+
+- [Home renovation in India: the complete guide](/blog/home-renovation-india-guide/)
+- [AC star ratings in India](/blog/ac-star-rating-iseer-india/)
+- [Home insurance in India](/blog/home-insurance-bharat-griha-raksha/)
+- [PM Surya Ghar rooftop solar guide](/blog/pm-surya-ghar-rooftop-solar-guide/)
