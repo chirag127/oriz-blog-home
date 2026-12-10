@@ -8,9 +8,11 @@ license: "MIT"
 # Oriz blog home hub knowledge
 
 - [Decisions](decisions.md): taxonomy, URL rules, frontmatter fields, migration scope, YMYL handling and hub boundaries.
+- [Architecture](architecture.md): static export, base path, routes, layout, MDX pipeline and lazy bundles.
+- [Commands](commands.md): build, test, lint, budget, file count, preview, CI and deploy.
 
 ## Layout
 
-- `content/<category>/<subcategory>/<slug>.mdx`: posts. URLs stay flat at `/blog/<slug>/` from the `slug` field.
+- `content/<category>/<subcategory>/<slug>.mdx`: posts. URLs stay flat inside the hub at `/blog/home/<slug>/` from the `slug` field.
 - `migration.json`: every old item that belongs to this hub, with its new slug and status.
-- The site shell (Next.js static export, layout kit, Worker config) is added by a later stage.
+- `app/`, `components/`, `lib/`, `scripts/`: the Next.js 16 static site. `vendor/`: oriz-kit tarballs.

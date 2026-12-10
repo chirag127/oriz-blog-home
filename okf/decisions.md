@@ -12,7 +12,7 @@ generated: { by: "Claude Code", at: "2026-12-11" }
 
 - Hub slug `/blog/home/` (taxonomy option A). Listing URLs are `/blog/home/<category>/<subcategory>/`.
 - 8 categories: buying-selling, renting-societies, land-records, home-improvement, interiors-decor, gardening, farming, environment. Subcategories follow `blog16/taxonomy.md` (2026-12-10 research).
-- Post URLs are flat: `/blog/<slug>/`. Moving a post between subcategories never changes its URL.
+- Post URLs are flat inside the hub: `/blog/home/<slug>/`. Moving a post between subcategories never changes its URL. (Site stage, 2026-12-11: one Worker per hub with `base_path` `/blog/home` cannot serve `/blog/<slug>/`, so the hub prefix is part of the post URL. MDX links written as `/blog/<slug>/` are rewritten at build time.)
 
 ## Frontmatter contract
 

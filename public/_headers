@@ -1,0 +1,5 @@
+/blog/home/_next/static/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/blog/home/pagefind/*
+  Cache-Control: public, max-age=3600

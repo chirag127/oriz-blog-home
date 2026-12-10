@@ -1,0 +1,16 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "oriz-blog-home",
+  "compatibility_date": "2026-12-10",
+  // Assets only: no main script, so no request runs Worker code or counts toward the daily request limit.
+  // out/ is flat (no blog/home/ folder inside); base_path matches the Next.js basePath in next.config.mjs.
+  "assets": {
+    "directory": "./out",
+    "base_path": "/blog/home",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash",
+    "run_worker_first": false
+  },
+  // Preview on workers.dev only. The oriz.in/blog/home routes are added later by the Finalize stage.
+  "workers_dev": true
+}
