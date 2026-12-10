@@ -1,0 +1,179 @@
+---
+title: "Rental income tax in India under the Income-tax Act 2025: full arithmetic, TDS and GST"
+description: "How rental income is taxed in India from 1 April 2026 under sections 20 to 25 of the Income-tax Act 2025: GAV, municipal taxes, the 30% standard deduction, home-loan interest in old vs new regimes, tenant TDS under section 393, and GST rules."
+slug: rental-income-tax-india-2025-act
+hub: home
+category: buying-selling
+subcategory: property-tax-capital-gains
+tags:
+  - rental-income-tax
+  - income-tax-act-2025
+  - house-property
+  - tds-on-rent
+  - section-393
+  - gst-on-rent
+type: supporting
+tldr: "From 1 April 2026, rental income is taxed under sections 20 to 25 of the Income-tax Act 2025 (old sections 22 to 27). Subtract municipal taxes actually paid to get Net Annual Value, take the flat 30% standard deduction under section 22(1)(a), then deduct eligible home-loan interest under section 22(1)(b). Up to two self-occupied houses carry nil annual value. Individual tenants paying over ₹50,000 a month deduct 2% TDS under section 393(1), Table serial 2(ii). Residential rent to an unregistered individual is GST-exempt."
+author: Chirag Singhal
+published: 2026-12-11
+updated: 2026-12-11
+lastChecked: 2026-12-11
+ymyl: true
+sensitive: false
+sources:
+  - https://www.incometaxindia.gov.in/documents/d/guest/income_tax_act_2025_as_amended_by_fa_act_2026-pdf
+  - https://www.incometaxindia.gov.in/documents/d/guest/faqs-on-tds-on-rent
+  - https://www.incometaxindia.gov.in/documents/d/guest/faqs-on-tax-deducted-source
+  - https://www.incometaxindia.gov.in/documents/81799/11848482/FAQs-on-Interplay-and-Transition.pdf
+  - https://cajournal.icai.org/article-details/deductions-available-under-the-new-tax-regime-section-202-of-the-income-tax-act-2025
+  - https://www.incometaxindia.gov.in/documents/20117/14614766/BudgetHighlights_2025-26.pdf/033a570f-7a94-e20a-f99b-e3dfb6b0018f?t=1767817034443
+  - https://www.gst.gov.in/
+---
+
+<Callout type="warning" title="General information, not tax advice">
+This guide explains the statutory structure of house-property taxation under the Income-tax Act 2025 (effective 1 April 2026). It is not chartered accountant or legal advice. Verify form numbers and recent circulars on incometaxindia.gov.in or with a qualified tax professional before filing. Last checked: 11 December 2026.
+</Callout>
+
+Rental income is one of the most common second incomes in India, and one of the most frequently miscalculated on tax returns. Landlords either forget the statutory 30% standard deduction, try to claim plumber bills on top of it, miss the difference between the old and new tax regimes on home-loan interest, or get caught off guard when a tenant deducts TDS.
+
+From **1 April 2026**, the **Income-tax Act, 2025** governs tax year 2026-27 onwards. The underlying arithmetic for house property stayed familiar, but the **section numbers changed**. This guide maps every old 1961 Act section to its 2025 Act equivalent and works through the complete calculation in order.
+
+*(This post rewrites and remaps an earlier ORIZ library article on rental income tax to the Income-tax Act 2025.)*
+
+## Old vs new section numbers at a glance
+
+| Rule | Income-tax Act, 2025 | Income-tax Act, 1961 (old) |
+| --- | --- | --- |
+| Charge: Income from house property | Section 20 | Section 22 |
+| Determination of annual value (GAV, municipal taxes, two self-occupied houses) | Section 21 | Section 23 |
+| Flat 30% standard deduction | Section 22(1)(a) | Section 24(a) |
+| Deduction for interest on borrowed capital | Section 22(1)(b) and 22(2) | Section 24(b) |
+| New tax regime (default regime) | Section 202 | Section 115BAC |
+| TDS on rent paid by an individual/HUF not liable to tax audit (>₹50,000/month) | Section 393(1), Table S. No. 2(ii) | Section 194-IB |
+
+[LIKELY: section mapping compiled from the Income-tax Act 2025 PDF on incometaxindia.gov.in and the Department's TDS FAQs.]
+
+## The computation, in the exact order the Act uses
+
+```mermaid
+flowchart LR
+  A[Gross Annual Value] --> B[Minus Municipal Taxes Paid]
+  B --> C[Net Annual Value]
+  C --> D[Minus 30% Standard Deduction]
+  D --> E[Minus Home Loan Interest]
+  E --> F[Income or Loss from House Property]
+```
+
+| Step | Line item | Rule under Income-tax Act 2025 |
+| --- | --- | --- |
+| 1 | Gross Annual Value (GAV) | Actual rent received or receivable for the tax year (or expected rent where applicable for deemed let-out property) |
+| 2 | Less: Municipal taxes | Deductible **only when actually paid by the owner** during that tax year, regardless of which year the bill belongs to |
+| 3 | **Net Annual Value (NAV)** | `GAV − Municipal taxes paid` |
+| 4 | Less: 30% standard deduction | Section 22(1)(a): flat 30% of NAV. No bills or proofs needed; actual repair/insurance bills cannot be claimed instead |
+| 5 | Less: Interest on borrowed capital | Section 22(1)(b): full interest for let-out property; up to ₹2 lakh for qualifying self-occupied property (old regime only) |
+| 6 | **Taxable income or loss** | Added to total income; loss set-off depends on the tax regime |
+
+### Worked example: a rented flat with no loan vs with a loan
+
+Suppose you own a flat rented for ₹40,000 a month (₹4,80,000 a year) and you paid ₹20,000 in municipal property tax during tax year 2026-27.
+
+| Line item | Flat with no home loan | Flat with ₹3,50,000 annual loan interest |
+| --- | --- | --- |
+| Gross Annual Value (GAV) | ₹4,80,000 | ₹4,80,000 |
+| Less: Municipal tax paid | ₹20,000 | ₹20,000 |
+| **Net Annual Value (NAV)** | **₹4,60,000** | **₹4,60,000** |
+| Less: 30% standard deduction (Sec. 22(1)(a)) | ₹1,38,000 | ₹1,38,000 |
+| Balance before interest | ₹3,22,000 | ₹3,22,000 |
+| Less: Home-loan interest (Sec. 22(1)(b)) | ₹0 | ₹3,50,000 |
+| **Income / (Loss) from house property** | **₹3,22,000 income** | **(₹28,000) loss** |
+
+Notice two things:
+
+1. **You get the 30% deduction even if you spent ₹0 on repairs.** Conversely, if you spent ₹2,00,000 renovating the kitchen, you still get only 30%—not actual bills.
+2. **Municipal tax works on cash basis.** If you paid three years of overdue property tax in one tax year, you deduct the whole payment in the year you paid it. If your tenant paid the municipal tax, you cannot deduct it.
+
+<ToolLink app="money" tool="income-tax" />
+
+## Old regime vs new regime: where landlords actually differ
+
+The tax regime choice (section 202 new regime vs old regime) changes three big rules for house property:
+
+| Feature | Old tax regime | New tax regime (Section 202) |
+| --- | --- | --- |
+| 30% standard deduction on let-out property | Allowed | Allowed |
+| Municipal taxes paid on let-out property | Allowed | Allowed |
+| Home-loan interest on **self-occupied** home | Allowed up to ₹2,00,000 (conditions apply) | **Not allowed** |
+| Home-loan interest on **let-out** home | Allowed with no cap | Allowed with no cap (reduces house-property income to nil) |
+| Set-off of **house-property loss against salary** | Allowed up to ₹2,00,000 per year; excess carried forward 8 years within the head | **Not allowed** against other heads; check carry-forward rules with a CA [LIKELY] |
+| Principal repayment deduction (old Sec. 80C) | Allowed within ₹1.5 lakh limit | **Not allowed** |
+
+[LIKELY: Income Tax Department guidance on self-occupied house property and ICAI journal analysis of section 202.]
+
+### The two-self-occupied-houses rule (simplified from Budget 2025)
+
+Earlier, an owner could claim a second vacant home as self-occupied with nil annual value only if they could not live in it due to employment, business or profession in another city. **Budget 2025 removed that condition.** Under the current rule carried into the 2025 Act, an individual can treat **up to two houses** as self-occupied with nil annual value if they live in them or cannot occupy them for **any reason**, provided no rent is received from them. [LIKELY: Finance Bill 2025 highlights and Income-tax Act 2025 text.]
+
+A **third** vacant house that is neither occupied nor actually let out is treated as **deemed let-out**, and you must offer its expected market rent to tax.
+
+### What if a rented flat stays vacant for part of the year?
+
+- If a flat is let out for 9 months and vacant for 3 months despite genuine effort to find a tenant, the GAV is the actual rent received for the 9 months (provided that rent is lower than expected rent solely because of vacancy).
+- Municipal taxes paid during the year and the 30% standard deduction still apply to that NAV.
+- Keep listing screenshots, broker emails or society move-out records as proof of vacancy if ever questioned.
+
+## Tenant TDS under section 393: what both sides must know
+
+When an **individual or HUF tenant** (whose accounts are not liable to tax audit) pays rent to a **resident landlord** exceeding **₹50,000 for a month or part of a month**, the tenant must deduct TDS at **2%** under **section 393(1), Table serial 2(ii)** of the Income-tax Act 2025 (replacing old section 194-IB). [LIKELY: Income Tax Department FAQs on TDS on rent.]
+
+Key mechanics:
+
+- **Rate:** 2% (reduced from 5% in October 2024 and carried forward at 2% into tax year 2026-27).
+- **When deducted:** Once a year, at the time of crediting or paying rent for the **last month of the tax year** (March) or the **last month of tenancy** if the tenant vacates earlier.
+- **No TAN needed:** The tenant deposits TDS using their PAN and the landlord's PAN via the challan-cum-statement on the income-tax portal (known as Form 26QC under the 1961 Act) and issues the TDS certificate (Form 16C equivalent).
+- **If the landlord is an NRI:** This ₹50,000/month and 2% rule does **not** apply. Rent paid to an NRI landlord attracts higher TDS from the first rupee, and the tenant needs a TAN.
+
+| Tenant mistake | Impact on the landlord | How to prevent it |
+| --- | --- | --- |
+| Landlord does not share PAN | Tenant must deduct TDS at 20% | Put the landlord's PAN in the rent agreement itself |
+| Tenant deducts 2% every month but forgets to deposit it in March | Credit never appears in AIS / Form 26AS; landlord faces tax demand | Write the TDS deposit date and certificate deadline into the rent agreement |
+| Tenant deducts TDS on refundable security deposit | Wrongly reduces refund / creates mismatch | Clearly separate refundable deposit from monthly rent in receipts |
+
+### A note on HRA and landlord PAN
+
+Even when monthly rent is below ₹50,000 (so no TDS applies), a salaried tenant claiming HRA exemption through their employer must report the landlord's PAN if annual rent exceeds **₹1,00,000** (above ₹8,333 a month). [LIKELY: Income Tax Department guidance on employee allowances.]
+
+## GST on rent: residential vs commercial
+
+GST on rent trips up landlords mostly because residential and commercial rules are opposite:
+
+| Property type | Tenant type | GST rule |
+| --- | --- | --- |
+| Residential dwelling (for residence) | Unregistered individual | **Exempt from GST** |
+| Residential dwelling | GST-registered business/person | Taxed under Reverse Charge Mechanism (RCM) payable by the registered tenant, except where rented purely for personal residence in their own capacity [LIKELY] |
+| Commercial property (shop, office, warehouse) | Any tenant, landlord turnover ≤ ₹20 lakh (unregistered) | If tenant is GST-registered, **18% GST under RCM** paid by the tenant (post-October 2024 RCM rule on renting immovable property by unregistered person to registered person) [LIKELY: verify current CBIC notification on gst.gov.in] |
+| Commercial property | Any tenant, landlord turnover > ₹20 lakh (registered) | **18% GST** charged on the invoice by the landlord |
+
+For an ordinary homeowner renting a flat to a salaried family, GST is zero. You only need to care about GST if you rent to a company/registered entity or own commercial property.
+
+## Four mistakes that trigger tax notices
+
+1. **Not reporting rent because the tenant paid in cash or no TDS was deducted.** Bank credits, tenant HRA claims reporting your PAN, and society or municipal records increasingly surface in your **Annual Information Statement (AIS)**. Unreported rent attracts interest and under-reporting or misreporting penalties.
+2. **Splitting rent into a spouse's or parent's bank account without co-ownership.** Income from house property is taxed in the hands of the **owner**, not whoever holds the bank account. Putting rent into a non-owner spouse's account triggers clubbing rules. Genuine co-ownership recorded in the sale deed, with rent split by ownership share, is completely legal.
+3. **Splitting rent into "rent" and "furniture/maintenance" to dodge the ₹50,000 TDS line.** If the agreement is a composite lease of a furnished flat, the department looks at substance. Keep genuine society maintenance paid directly by the tenant to the society separate and documented.
+4. **Forgetting to check AIS in April.** If your tenant deducted 2% TDS, confirm it appears in your AIS and Tax Information Summary before filing your ITR, so your credit is not rejected.
+
+## India vs the world: how rental tax compares
+
+| Country | Deduction style | Mortgage interest on rentals |
+| --- | --- | --- |
+| **India (2025 Act)** | Flat **30% standard deduction** (no bills needed) plus municipal taxes paid | Fully deductible against rent (loss set-off restricted in new regime) |
+| **United States** | **Actual itemised expenses** (repairs, insurance, property tax, HOA, management) plus 27.5-year building depreciation | Fully deductible against rental income |
+| **United Kingdom** | Actual allowable expenses (no flat 30% deduction) | Restricted to a **20% basic-rate tax credit** for individual residential landlords (Section 24), not a full deduction |
+
+India's flat 30% deduction is simpler than the US and UK systems and generous for low-maintenance flats, though it does not shelter big capital repairs the way US depreciation does.
+
+## Related reading
+
+- [Rental yield in India: gross, net and after-tax reality check](/blog/rental-yield-india-reality-check/)
+- [Selling a house in India: capital gains under the Income-tax Act 2025](/blog/selling-house-capital-gains-india/)
+- [Rent agreements in India: 11-month leave and licence, stamp duty and Model Tenancy Act](/blog/rent-agreement-india-11-month-guide/)

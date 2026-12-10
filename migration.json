@@ -1,0 +1,88 @@
+{
+  "hub": "home",
+  "generated": "2026-12-11",
+  "note": "Every old item that belongs to the home hub. Old repos are read-only; sources are deleted only after this file says migrated or merged and the new post is live. Old URL guesses follow the oriz-site rule /<domain>/<category>/<id>/ with the NN- prefix removed (okf/architecture.md in oriz-site).",
+  "counts": { "migrated": 4, "merged": 4, "pending": 0, "total": 8 },
+  "items": [
+    {
+      "old_path": "oriz-site/src/content/library/money-finance/real-estate/property-decisions/01-rera-what-it-protects-and-does-not.md",
+      "old_url_guess": "https://oriz.in/money-finance/real-estate/rera-what-it-protects-and-does-not/",
+      "new_slug": "buying-a-home-in-india-guide",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/money-finance/real-estate/property-decisions/02-land-title-due-diligence-encumbrance.md",
+      "old_url_guess": "https://oriz.in/money-finance/real-estate/land-title-due-diligence-encumbrance/",
+      "new_slug": "buying-a-home-in-india-guide",
+      "status": "merged"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/money-finance/real-estate/property-decisions/03-rental-yield-reality-check-india.md",
+      "old_url_guess": "https://oriz.in/money-finance/real-estate/rental-yield-reality-check-india/",
+      "new_slug": "rental-yield-india-reality-check",
+      "status": "migrated"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/money-finance/real-estate/property-decisions/04-rental-income-tax-house-property-arithmetic.md",
+      "old_url_guess": "https://oriz.in/money-finance/real-estate/rental-income-tax-house-property-arithmetic/",
+      "new_slug": "rental-income-tax-india-2025-act",
+      "status": "migrated"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/rera-what-it-protects-and-does-not.md",
+      "old_url_guess": null,
+      "new_slug": "buying-a-home-in-india-guide",
+      "status": "merged"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/land-title-due-diligence-encumbrance.md",
+      "old_url_guess": null,
+      "new_slug": "buying-a-home-in-india-guide",
+      "status": "merged"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/rental-yield-reality-check-india.md",
+      "old_url_guess": null,
+      "new_slug": "rental-yield-india-reality-check",
+      "status": "migrated"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/rental-income-tax-house-property-arithmetic.md",
+      "old_url_guess": null,
+      "new_slug": "rental-income-tax-india-2025-act",
+      "status": "migrated"
+    }
+  ],
+  "not_home": [
+    {
+      "old_path": "oriz-site/src/content/library/money-finance/loans-credit/home-loans/01-home-loan-emi-breakup-principal-interest.md",
+      "owner_hub": "banking",
+      "reason": "taxonomy: banking/loans/home-loans owns loan mechanics"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/money-finance/loans-credit/home-loans/02-prepay-home-loan-or-invest-the-surplus.md",
+      "owner_hub": "banking",
+      "reason": "taxonomy: banking/loans/home-loans"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/money-finance/alternatives/alternative-assets/04-fractional-real-estate-platforms.md",
+      "owner_hub": "invest",
+      "reason": "investment product (gold-and-alternatives)"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/law-rights-fraud/financial-crime/grey-zone-finance/02-benami-property-act-prohibition.md",
+      "owner_hub": "gov",
+      "reason": "law; the pillar links the topic in one paragraph only"
+    },
+    {
+      "old_path": "oriz-site/content/blog/income-tax-saving-india/part-5-home-loan.mdx",
+      "owner_hub": "tax",
+      "reason": "tax deductions series"
+    },
+    {
+      "old_path": "oriz-site/content/blog/old-laptop-home-server, windows-home-server-series, windows-native-home-server",
+      "owner_hub": "tech",
+      "reason": "home server is a tech topic, not home living"
+    }
+  ]
+}
