@@ -1,0 +1,176 @@
+---
+title: "EV charging at home in India: rules, tariffs, wiring and housing society permissions"
+description: "How to charge an electric scooter or car at home in India: the Ministry of Power 2024 guidelines allowing existing connections or separate EV meters, domestic versus EV tariffs, sanctioned load, 16 A sockets versus 3.3 kW and 7.4 kW wallboxes, RCD and earthing safety, getting permission in a housing society, and charging with rooftop solar."
+slug: ev-charging-at-home-india
+hub: home
+category: environment
+subcategory: rooftop-solar-and-energy
+tags:
+  - ev-charging
+  - electric-vehicle
+  - home-charging
+  - electricity-tariff
+  - housing-society
+  - solar
+type: supporting
+tldr: "Under the Ministry of Power's 2024 EV charging guidelines, you can charge an electric vehicle at home using your existing domestic electricity connection at the domestic tariff, or ask your discom for a separate metered connection at a dedicated EV tariff. Check your sanctioned load first: a scooter needs a 6 A or 16 A socket, while a car uses a 16 A portable charger (about 3.3 kW) or a 7.4 kW AC wallbox. Run a dedicated line from the distribution board with the right wire size, proper earthing, an MCB and a 30 mA RCD. In a housing society, write to the committee for permission, offer a sub-meter or your own meter line, and share the safety plan. Pairing daytime charging with rooftop solar cuts the running cost further."
+author: Chirag Singhal
+published: 2026-12-11
+updated: 2026-12-11
+lastChecked: 2026-12-11
+ymyl: false
+sensitive: false
+sources:
+  - https://www.powermin.gov.in/static/uploads/2025/07/0778e46ab2a12de26bf3d9f2239db9c1.pdf
+  - https://pib.gov.in/PressReleseDetailm.aspx?PRID=2110244
+  - https://evyatra.beeindia.gov.in/central-govt-initiative-details/ministry-of-power-mop-2024/
+  - https://sansad.in/getFile/annex/266/AU1587_y7ofyg.pdf
+  - https://cea.nic.in/
+  - https://www.bis.gov.in/
+---
+
+<Callout type="warning" title="Use a licensed electrician">
+An EV draws high current for hours at a time, which will overheat undersized wires and loose sockets. Have a licensed electrician inspect the load, earthing and protection before installing a charging point. Last checked: 11 December 2026.
+</Callout>
+
+This post is part of the environment category. It sits with [PM Surya Ghar rooftop solar guide](/blog/pm-surya-ghar-rooftop-solar-guide/) and the pillar [Green homes in India](/blog/green-home-india-guide/). For choosing an electric scooter or car, see the travel and vehicles hub.
+
+## What the national rules say
+
+On **17 September 2024**, the Ministry of Power issued the **Guidelines for Installation and Operation of Electric Vehicle Charging Infrastructure, 2024**, covering private, semi-public and public charging, including homes and group housing societies. [LIKELY: MoP PDF and PIB release.]
+
+The two rules that matter most to a home owner:
+
+1. **Existing connection allowed.** You may charge an EV at home using your existing domestic electricity connection, billed at the **domestic tariff**. [LIKELY]
+2. **Separate connection option.** You may also apply to your electricity distribution company (discom) for a **separate metered connection** for EV charging, billed at a **dedicated EV charging tariff** set by the state electricity regulator. [LIKELY]
+
+### Domestic meter versus a separate EV meter
+
+| Option | Pros | Cons |
+| --- | --- | --- |
+| Existing domestic meter | Fast, no new meter deposit or fixed charge, works with rooftop solar net metering | Extra units may push you into a higher domestic tariff slab |
+| Separate EV meter | Dedicated flat EV tariff (often lower than top domestic slabs); clean billing in a society parking bay | New connection fee, monthly fixed charge, extra wait |
+
+Check your state electricity regulator's current tariff order before deciding. For a scooter (2 to 4 kWh per charge), the existing meter is almost always simpler. For a car driven 1,000+ km a month in a city with steep top domestic slabs, a separate EV meter can save money.
+
+## What charger your vehicle needs
+
+| Vehicle | Typical battery | Usual home charger | Power | Overnight charge (8 hours) |
+| --- | --- | --- | --- | --- |
+| Electric scooter or bike | 2 to 4.5 kWh | 6 A or 16 A portable charger | 0.5 to 1.5 kW | Full charge in 3 to 6 hours |
+| Electric car (portable charger) | 25 to 60 kWh | 16 A industrial or 3-pin socket | 3 to 3.3 kW | About 24 kWh (roughly 120 to 180 km) |
+| Electric car (AC wallbox) | 30 to 70+ kWh | 7.4 kW single-phase wallbox | 7.4 kW | About 55 kWh (full for most cars) |
+| Large EV (3-phase) | 60 to 100 kWh | 11 kW or 22 kW 3-phase wallbox | 11 to 22 kW | Full charge easily |
+
+[LIKELY: standard AC charging figures; actual range depends on the car and driving.]
+
+Most Indian car owners drive under 50 km a day, which uses about 7 to 10 kWh. A simple 3.3 kW setup handles that easily overnight. A 7.4 kW wallbox is useful if you drive long distances often or want faster top-ups, and it usually needs a higher sanctioned load (often 7 kW to 10 kW or a 3-phase supply).
+
+<Chart
+  type="bar"
+  title="Energy added in 8 hours of overnight charging, kWh"
+  x="charger"
+  y="kwh"
+  unit="kWh"
+  data={[
+    { charger: "Scooter (0.8 kW)", kwh: 6 },
+    { charger: "Car 16A (3.3 kW)", kwh: 26 },
+    { charger: "Car wallbox (7.4 kW)", kwh: 59 }
+  ]}
+/>
+
+## Sanctioned load: check your bill first
+
+Your electricity bill shows your **sanctioned load** (in kW). Adding a 3.3 kW or 7.4 kW charger on top of ACs, a geyser and a fridge can exceed it.
+
+- Exceeding sanctioned load can trip your main breaker or attract excess-demand penalties on your bill.
+- Apply online to your discom for a **load enhancement** if needed. It usually costs a security deposit per extra kW and takes a few days to weeks.
+- Charge overnight (after 11 pm), when ACs and kitchen appliances are mostly off, to avoid peak loads and take advantage of time-of-day tariffs where offered.
+
+## Wiring and safety
+
+```mermaid
+flowchart LR
+  M[Your meter / DB] --> MCB[Dedicated MCB]
+  MCB --> RCD[30 mA RCD / RCBO]
+  RCD --> C[Properly sized copper cable in conduit]
+  C --> S[Weatherproof lockable box + 16A socket or wallbox]
+  E[Good earthing pit] --> S
+```
+
+Never plug an EV charger into an old multi-plug adapter or a thin extension cord.
+
+| Safety item | What to check |
+| --- | --- |
+| Dedicated circuit | Direct copper cable from your meter or DB to the parking bay, with no other sockets tapped off it |
+| Cable size | Sized for the current and the cable run length (long runs from a 10th-floor meter to a basement need thicker cable to limit voltage drop) |
+| MCB and RCD | Right-rated MCB plus a 30 mA RCD or RCBO; follow the charger maker's guidance on Type A or Type B RCD |
+| Earthing | Solid earthing; most car chargers refuse to start if earthing is weak or neutral-earth voltage is high |
+| Enclosure | Lockable, weatherproof (IP65 or similar) box if outdoors or in open parking |
+| Fire safety | Keep away from flammable clutter; basement parking needs ventilation and fire equipment |
+
+For the home wiring basics behind MCBs, RCDs and earthing, see [Home electrical safety in India](/blog/home-electrical-safety-rcd-india/).
+
+<Callout type="tip" title="Do not charge a scooter battery inside a bedroom or hallway">
+If your scooter has a removable battery, charge it in a ventilated area away from beds, exits and curtains, using only the manufacturer's charger. Never charge a damaged or swollen battery.
+</Callout>
+
+## Getting permission in a housing society
+
+This is the hardest part for most flat owners. Societies worry about transformer load, basement fire risk, cable mess and theft of common electricity.
+
+How to make approval smooth:
+
+1. **Apply in writing** to the managing committee with your parking slot number, the charger rating and the licensed electrician's details.
+2. **Offer to draw power from your own meter** (or apply for a separate EV meter in your name) so the society pays nothing.
+3. **Share the safety specs**: armoured cable in a neat conduit, dedicated MCB and RCD, lockable box, and earthing test.
+4. **Point to official guidelines.** The Ministry of Power's 2024 guidelines cover residential premises and group housing societies, and several states (such as Delhi and Maharashtra) have issued society EV charging advisories or model SOPs. [LIKELY]
+5. **Propose a society policy** if several residents want EVs. Shared slow chargers or a planned busbar for parking bays avoid chaos later.
+
+If you are a **tenant**, get the landlord's written permission too, and agree whether you will take the wallbox with you when you leave. See [Renting a home in India](/blog/renting-a-home-in-india-guide/).
+
+## Running cost: a worked example
+
+Take a car that gives 7 km per kWh (a realistic urban figure for a compact electric car) and a domestic electricity rate of 8 rupees per kWh.
+
+| Item | Electric car at home | Petrol car (15 km/l, petrol at 100 rupees/l) |
+| --- | --- | --- |
+| Energy cost per km | about 1.15 rupees (allowing ~10% charging loss: ~1.25 rupees) | about 6.65 rupees |
+| Cost for 1,000 km a month | about 1,250 rupees | about 6,650 rupees |
+
+[GUESS: illustrative figures; real tariffs, fuel prices and efficiency vary.]
+
+## Pairing EV charging with rooftop solar
+
+If you have a grid-connected rooftop solar plant under net metering:
+
+- Daytime solar generation exports to the grid and offsets your night-time EV charging units (under net metering rules, depending on your state).
+- If you work from home or park at home in the day, charging directly from solar avoids even grid losses.
+- A 1 kW solar panel makes roughly 1,200 to 1,500 kWh a year in much of India, enough to drive an electric car roughly 7,000 to 10,000 km a year. [GUESS: rough arithmetic.]
+
+See [PM Surya Ghar rooftop solar guide](/blog/pm-surya-ghar-rooftop-solar-guide/).
+
+## India and the world
+
+| Place | Home EV charging norm | Notes |
+| --- | --- | --- |
+| India | 16 A sockets and 3.3 to 7.4 kW wallboxes; MoP 2024 guidelines | Existing meter or separate EV meter allowed |
+| United Kingdom | 7 kW smart home chargers; new homes require charge points | Off-peak overnight EV tariffs common [LIKELY] |
+| United States | Level 1 (120 V) and Level 2 (240 V, 7 to 11 kW) | Some states have "right to charge" laws for apartments [LIKELY] |
+| Norway | 7 to 11 kW in houses; apartment right-to-charge law | Load-balancing shared systems common in flats [LIKELY] |
+
+## A short checklist
+
+- [ ] Sanctioned load checked on the latest electricity bill
+- [ ] Domestic tariff vs separate EV meter compared for your discom
+- [ ] Licensed electrician hired; dedicated cable, MCB, 30 mA RCD and earthing checked
+- [ ] Weatherproof, lockable box fitted at the parking bay
+- [ ] Written permission obtained from the housing society (and landlord if renting)
+- [ ] Charger and vehicle parked clear of exits and flammable items
+
+## Related reading
+
+- [Green homes in India: the complete guide](/blog/green-home-india-guide/)
+- [PM Surya Ghar rooftop solar guide](/blog/pm-surya-ghar-rooftop-solar-guide/)
+- [Home electrical safety in India](/blog/home-electrical-safety-rcd-india/)
+- [Housing society maintenance charges and GST](/blog/housing-society-maintenance-charges-gst/)
