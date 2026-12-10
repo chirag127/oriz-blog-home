@@ -1,0 +1,177 @@
+---
+title: "Rainwater harvesting at home in India: rules by city, how much you can collect and how to set it up"
+description: "A practical guide to rooftop rainwater harvesting for Indian homes and housing societies: where it is mandatory (Delhi, Bengaluru, Tamil Nadu and others), the formula for how much water a roof collects, storage versus recharge, first-flush filters, recharge pits and borewell recharge, costs, maintenance and water-bill rebates."
+slug: rainwater-harvesting-home-india
+hub: home
+category: environment
+subcategory: water-and-rainwater
+tags:
+  - rainwater-harvesting
+  - groundwater-recharge
+  - water-saving
+  - housing-society
+  - borewell
+  - monsoon
+type: supporting
+tldr: "A roof collects about 0.8 litres for every square metre and every millimetre of rain, after losses. A 100 square metre roof in a city with 800 mm of rain can collect about 64,000 litres a year. Rooftop rainwater harvesting is mandatory for plots of 100 square metres and more in Delhi, for sites of 2,400 sq ft and more (1,200 sq ft for new buildings) in Bengaluru, and for buildings across Tamil Nadu. Most homes either store the water in a tank for non-drinking use or send it to a recharge pit or an old borewell. Fit a first-flush device and a filter, keep sewage away from recharge structures, and clean the system before every monsoon."
+author: Chirag Singhal
+published: 2026-12-11
+updated: 2026-12-11
+lastChecked: 2026-12-11
+ymyl: false
+sensitive: false
+sources:
+  - https://djb.gov.in/DJBRMSApp/FileDownload?docID=109018687&fileName=Rebate%20for%20RWH%20on%20plot%20size%20100%20Sqm%20and%20more.pdf
+  - https://delhijalboard.delhi.gov.in/sites/default/files/Jalboard/generic_multiple_files/rwh.pdf
+  - https://www.kscst.org.in/rwh_files/pdf/BWSSB_RWH_Act.pdf
+  - https://sansad.in/getFile/loksabhaquestions/annex/1711/AU144.pdf
+  - https://cgwb.gov.in/
+  - https://jalshakti-dowr.gov.in/
+---
+
+<Callout type="note" title="Rules and rebates differ by city">
+Rainwater harvesting rules are set by state and city laws and building bye-laws, and they change. Check your water board or municipal corporation's current rules, and use a qualified plumber or a groundwater expert for recharge wells. Last checked: 11 December 2026.
+</Callout>
+
+This post is part of the environment category. Water stress in Indian cities is growing, and much of the rain that falls on roofs runs into drains. Harvesting it lowers water bills, recharges groundwater and cuts local flooding.
+
+## Where it is mandatory
+
+| City or state | Rule | Incentive or penalty |
+| --- | --- | --- |
+| Delhi | Rooftop RWH mandatory for plots of 100 sq m and more | Delhi Jal Board gives a 10% water bill rebate for plots of 100 sq m and more with a working system; higher rebates for 500 sq m and more with RWH and wastewater recycling |
+| Bengaluru | Mandatory for sites of 2,400 sq ft and more for existing buildings, and 1,200 sq ft and more for new buildings (BWSSB Amendment Act 2009) | The Board can build the system and recover the cost; reports describe water bill penalties of 50% for three months, then 100% |
+| Tamil Nadu (including Chennai) | Mandatory for all buildings since a 2003 state law and campaign | Connections can be refused for new buildings without RWH |
+| Other cities | Many building bye-laws require RWH for new buildings above a plot size | Check your municipal bye-laws |
+
+[LIKELY: Delhi Jal Board orders and a Lok Sabha answer for Delhi; the BWSSB Amendment Act 2009 and news reports for Bengaluru; Tamil Nadu from state-level sources. The Model Building Bye-Laws 2016 also recommend RWH.]
+
+## How much water your roof can collect
+
+Use this formula:
+
+> Water collected (litres) = Roof area (sq m) × Rainfall (mm) × Runoff coefficient
+
+The runoff coefficient is about **0.8** for a concrete or tiled roof, because some water is lost to splash, evaporation and the first flush. [LIKELY: standard design value in CGWB guidance.]
+
+| City | Typical yearly rainfall (mm) | 100 sq m roof (litres a year) |
+| --- | --- | --- |
+| Delhi | about 700 to 800 | about 56,000 to 64,000 |
+| Bengaluru | about 900 to 1,000 | about 72,000 to 80,000 |
+| Chennai | about 1,300 to 1,400 | about 1,04,000 to 1,12,000 |
+| Mumbai | about 2,200 to 2,500 | about 1,76,000 to 2,00,000 |
+
+[GUESS: rounded climate normals; check IMD data for your district.]
+
+<Chart
+  type="bar"
+  title="Water a 100 sq m roof can collect in a year (litres, mid-range estimate)"
+  x="city"
+  y="litres"
+  unit="L"
+  data={[
+    { city: "Delhi", litres: 60000 },
+    { city: "Bengaluru", litres: 76000 },
+    { city: "Chennai", litres: 108000 },
+    { city: "Mumbai", litres: 188000 }
+  ]}
+/>
+
+A family of four using 135 litres per person a day uses about 2 lakh litres a year. A small roof will not meet all of it, but it can cover a large share of garden, washing and flushing use, or recharge groundwater for the borewell.
+
+## Two ways to use the water
+
+| Approach | How it works | Good for |
+| --- | --- | --- |
+| Storage | Roof water goes through a filter into a sump or tank, used for flushing, washing, gardening, and drinking after proper treatment | Houses with space for a sump; areas with short dry spells |
+| Recharge | Roof water goes through a filter into a recharge pit, trench or an old borewell, refilling the ground | Societies and houses that rely on borewells; areas with falling water tables |
+
+Many systems combine both: store what you can, and send overflow to recharge.
+
+```mermaid
+flowchart LR
+  R[Roof] --> D[Downpipes]
+  D --> F[First-flush device]
+  F --> S[Filter: mesh, sand, gravel, charcoal]
+  S --> T[Storage sump or tank]
+  T --> O[Overflow]
+  O --> P[Recharge pit or borewell]
+  S --> P
+```
+
+## The main parts
+
+1. **Clean roof and gutters.** Remove leaves, bird droppings and loose materials. Do not let the roof drain carry kitchen or toilet water.
+2. **First-flush device.** Diverts the first few millimetres of rain, which carry dust and droppings. A rule of thumb is to divert about 1 to 2 mm of rain from the roof area. [LIKELY]
+3. **Filter.** A mesh, then a bed of sand, gravel and sometimes charcoal, or a ready-made filter unit.
+4. **Storage** (sump, tank) with a lid, mosquito-proof vents and an overflow.
+5. **Recharge structure:** a pit about 1 to 1.5 m wide and 2 to 3 m deep filled with boulders, gravel and sand; or a trench; or a recharge well; or a defunct borewell with a filter.
+
+## Recharging a borewell: do it safely
+
+- Only **roof water** should go into a borewell. Never surface runoff from roads or drains.
+- Use a good filter, and keep the borewell at a safe distance from septic tanks and soak pits.
+- In areas with shallow groundwater, contamination risk is higher; ask a groundwater expert.
+
+<Callout type="warning" title="Do not recharge with dirty water">
+Sending polluted water into a borewell can contaminate the aquifer that you and your neighbours drink from. Keep the system clean and filtered, and never connect sewage, kitchen waste water or road runoff to it.
+</Callout>
+
+## Costs
+
+| System | Indicative cost |
+| --- | --- |
+| Simple recharge pit for an independent house | 15,000 to 40,000 rupees |
+| Filter unit and piping to an existing sump | 10,000 to 30,000 rupees |
+| Housing society system with several recharge wells | 1 lakh rupees and above |
+
+[GUESS: indicative 2026 ranges; get local quotes. Some cities list approved RWH consultants.]
+
+## Maintenance
+
+- Before the monsoon: clean the roof, gutters and first-flush device.
+- Wash or replace the filter media every year or two.
+- Clean the sump at least once a year.
+- Check that the recharge pit is not clogged; replace the top sand layer if water stands.
+- Keep the system mosquito-proof; stagnant water breeds dengue mosquitoes.
+
+## Housing societies
+
+A society's large roof area and borewells make RWH especially useful.
+
+1. Ask the managing committee to commission a survey of roof area, drains and borewells.
+2. Get quotes from consultants, with designs and the number of recharge wells.
+3. Approve it in a general body meeting and record who maintains it.
+4. Apply for the water bill rebate where the city offers one.
+
+## Using AC and RO waste water
+
+- **AC condensate** is close to distilled water. Collect it for plants or cleaning.
+- **RO reject water** is high in salts. Use it for mopping or flushing, not for plants in quantity.
+
+## India and the world
+
+| Place | Rainwater policy |
+| --- | --- |
+| India | Mandatory in many cities for plots above a size; Jal Shakti Abhiyan "Catch the Rain" campaign |
+| Australia | Many states encourage or require rainwater tanks in new homes |
+| Germany | Stormwater fees encourage on-site harvesting |
+| Singapore | Rooftops and drains feed reservoirs as part of the national water plan |
+
+[LIKELY: general descriptions.]
+
+## A short checklist
+
+- [ ] Check your city's RWH rule and rebate
+- [ ] Measure roof area and estimate yearly collection
+- [ ] Decide on storage, recharge or both
+- [ ] First-flush device and filter fitted
+- [ ] Borewell recharge only with filtered roof water
+- [ ] Pre-monsoon cleaning every year
+- [ ] Apply for the water bill rebate
+
+## Related reading
+
+- [Waterproofing a terrace, bathroom or wall](/blog/waterproofing-terrace-bathroom-india/)
+- [Terrace and balcony vegetable gardening](/blog/terrace-vegetable-garden-india/)
+- [Heatwaves in India: how to keep a home cool](/blog/heatwave-home-cooling-india/)
