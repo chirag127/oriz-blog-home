@@ -8,7 +8,7 @@ interiors, gardening, farming and environment. India first.
 
 - This repository is `chirag127/oriz-blog-home`.
 - It is the submodule `hubs/oriz-blog-home` in the blog umbrella `chirag127/oriz-guides`.
-- `oriz-guides` is the `guides/` submodule of the top umbrella `chirag127/oriz`.
+- `oriz-guides` is the `guides/` submodule of the top umbrella `chirag127/oriz-root`.
 - Shared blog pages, redirects and cross-hub checks live in `oriz-guides`.
 
 ## Stack
