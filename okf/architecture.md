@@ -26,7 +26,7 @@ generated: { by: "Claude Code", at: "2026-12-11" }
   non-sticky header with global `oriz.in` sections, Ctrl+K Pagefind search, settings gear and theme toggle;
   left sidebar with active categories and subcategories (phone drawer below 1024px); footer with privacy
   choices button.
-- Layout 0.2.0: the desktop sidebar collapses to a 56 px icon rail (state kept in `localStorage` key
+- Layout 0.2.1: the desktop sidebar collapses to a 56 px icon rail (state kept in `localStorage` key
   `oriz:sidebar-collapsed`). Hover or keyboard focus peeks a 256 px overlay without moving `main`.
   Tooltips are Base UI and load in their own chunk. Delete `.next` before a build after a kit upgrade,
   or stale CSS can break the rail.
