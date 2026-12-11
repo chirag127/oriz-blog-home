@@ -5,6 +5,14 @@ records, home improvement, interiors, gardening, farming and environment).
 
 Read `okf/index.md` first. It links the architecture, commands and content decisions.
 
+## Location
+
+- Repository `chirag127/oriz-blog-home`, checked out as the submodule `hubs/oriz-blog-home` inside the blog umbrella `chirag127/oriz-guides`.
+- `oriz-guides` is itself the `guides/` submodule of the top umbrella `chirag127/oriz` (home site, with `apps/` = `oriz-apps` and `kit/` = `oriz-kit`).
+- Shared blog work (the `/blog/` index, `/blog/rss.xml`, redirects, cross-hub checks, taxonomy and blog rules, new-hub template) lives in `oriz-guides`, not here.
+- This repo builds on its own. It reads no sibling folders; the `@chirag127/*` packages come from `vendor/` tarballs.
+- Commit and push here first, then bump the pointer in `oriz-guides`.
+
 ## Stack
 
 - Next.js 16.5.1 App Router with `output: 'export'`, `trailingSlash: true` and `basePath: '/blog/home'`.
