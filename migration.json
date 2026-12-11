@@ -2,7 +2,7 @@
   "hub": "home",
   "generated": "2026-12-11",
   "note": "Every old item that belongs to the home hub. Old repos are read-only; sources are deleted only after this file says migrated or merged and the new post is live. Old URL guesses follow the oriz-site rule /<domain>/<category>/<id>/ with the NN- prefix removed (okf/architecture.md in oriz-site).",
-  "counts": { "migrated": 4, "merged": 4, "pending": 0, "total": 8 },
+  "counts": { "migrated": 7, "merged": 5, "pending": 0, "total": 12 },
   "items": [
     {
       "old_path": "oriz-site/src/content/library/money-finance/real-estate/property-decisions/01-rera-what-it-protects-and-does-not.md",
@@ -50,6 +50,30 @@
       "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/rental-income-tax-house-property-arithmetic.md",
       "old_url_guess": null,
       "new_slug": "rental-income-tax-india-2025-act",
+      "status": "migrated"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/buying-a-home-end-to-end.mdx",
+      "old_url_guess": "https://chirag127.github.io/arthanomy/library/buying-a-home-end-to-end/",
+      "new_slug": "buying-a-home-in-india-guide",
+      "status": "merged"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/crop-economics-and-margin-analysis.mdx",
+      "old_url_guess": "https://chirag127.github.io/arthanomy/library/crop-economics-and-margin-analysis/",
+      "new_slug": "crop-cost-of-cultivation-profit-india",
+      "status": "migrated"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/farmland-as-a-financial-asset.mdx",
+      "old_url_guess": "https://chirag127.github.io/arthanomy/library/farmland-as-a-financial-asset/",
+      "new_slug": "farmland-investment-india-returns",
+      "status": "migrated"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/under-construction-versus-ready-property.mdx",
+      "old_url_guess": "https://chirag127.github.io/arthanomy/library/under-construction-versus-ready-property/",
+      "new_slug": "under-construction-vs-ready-flat-india",
       "status": "migrated"
     }
   ],
